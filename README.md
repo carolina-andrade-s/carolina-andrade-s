@@ -1,10 +1,11 @@
 # | Descrição sobre... Carolina 👩🏾‍💻
 
-## Software Developer | Back-end Developer
+## Software Developer | DevOps Engineer | QA
 
 Olá, tudo bem? Me chamo Carolina, mas pode me chamar de Carol! Sou desenvolvedora de software e comecei minha jornada na tecnologia no Colégio Estadual Monteiro Lobato (CIMOL), em Taquara-RS.
 
-Tenho um interesse especial pelo desenvolvimento Back-end, lógica de programação, orientação a objetos e construção de aplicações. Gosto de explorar diferentes linguagens, compreender como os sistemas funcionam e transformar conhecimentos em projetos práticos.
+Tenho um interesse especial pelo desenvolvimento Back-end, lógica de programação, orientação a objetos e construção de aplicações. 
+Gosto de explorar diferentes linguagens, compreender como os sistemas funcionam e transformar conhecimentos em projetos práticos.
 
 Além do desenvolvimento de software, também estou ampliando meus conhecimentos em Cibersegurança e QA (Quality Assurance), por meio de cursos e estudos voltados à segurança da informação, testes e qualidade de software.
 
