@@ -1,8 +1,4 @@
-
-
-
-
-👩🏾‍💻 Carolina Andrade
+# 👩🏾‍💻 Carolina Andrade
 
 Software Developer | Back-end Developer
 
