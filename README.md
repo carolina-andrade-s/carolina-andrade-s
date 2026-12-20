@@ -1,6 +1,6 @@
-# 👩🏾‍💻 Carolina Andrade
+# | Descrição sobre... Carolina 👩🏾‍💻
 
-Software Developer | Back-end Developer
+## Software Developer | Back-end Developer
 
 Olá, tudo bem? Me chamo Carolina, mas pode me chamar de Carol! Sou desenvolvedora de software e comecei minha jornada na tecnologia no Colégio Estadual Monteiro Lobato (CIMOL), em Taquara-RS.
 
