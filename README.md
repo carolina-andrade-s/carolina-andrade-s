@@ -1,4 +1,4 @@
-# | Descrição sobre... Carolina 👩🏾‍💻
+# Descrição sobre... Carolina 👩🏾‍💻
 
 ## Software Developer | DevOps Engineer | QA
 
